@@ -1,32 +1,27 @@
-# Markt-News 2026-11-28
+# Markt-News 2026-11-29
 
 **MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre Aufwärtsdynamik fort (S&P 500 +1,60 %, Nasdaq 100 +2,61 %), während die wichtigsten Kryptowährungen weiter unter Druck standen. Gold profitierte stark (+2,94 %) und die US‑10‑Jahres‑Rendite stieg deutlich (+1,82 %).  
+Die Aktienmärkte haben sich gestern stark erholt – S&P 500 +1,60 %, Nasdaq 100 +2,61 % und DAX +0,90 % – während Gold mit +3,75 % das sicherste Asset bleibt. Im Kryptobereich herrscht jedoch extreme Angst (Fear & Greed‑Index 11) und die Kurse zeigen nur geringe Zuwächse.
 
 **AKTIEN**  
-- KI‑ und Halbleiter‑Themen bleiben treibend: Nvidia steht im Fokus von Kongress‑Hearings und Analysten‑Upgrades, während AI‑bezogene Aktien werden als defensive Optionen diskutiert.  
-- Banken‑ und Finanzsektor: First Citizens Bank übernimmt United Fidelity; BNY Mellon kündigt kleine Dividenden für Municipals an.  
-- Rohstoff‑ und Energie‑Sektor: WTI‑Öl fällt leicht (‑0,72 %); Argentina‑Streit um Falkland‑Öl wird vom Internationalen Gerichtshof abgewiesen.  
-- Immobilien‑ und Konsum‑Sektor: Deutsche Heizkosten‑Sorgen und US‑Black‑Friday‑Konsumausblick beeinflussen DAX‑ und Einzelhandels‑Stimmungen.  
+- **AI‑ und Technologietitel**: Erwartete Ergebnisse von Salesforce und die anhaltende „AI‑Turmoil“ treiben das Interesse an defensiven Tech‑Aktien.  
+- **Luxus‑ und Konsumgüter**: Louis Vuitton ersetzt seinen China‑Chef nach starkem Umsatzrückgang – ein Warnsignal für den Luxus‑Sektor.  
+- **Gesundheits‑ und Medizintechnik**: GE HealthCare meldet zwei neue KI‑gestützte Gehirn‑MRI‑Tools, was das Interesse an Med‑Tech‑Aktien beflügelt.  
+- **Energie**: OPEC+ bestätigt unveränderte Förderziele für Q1 2027, während WTI‑Öl bei –0,72 % liegt – ein gemischtes Bild für den Energiesektor.
 
 **KRYPTO**  
-- Angst‑Stimmung erreicht Extremwerte (Fear & Greed Krypto = 10), Bitcoin und Ethereum verlieren jeweils rund 1,3 %.  
-- Marktteilnehmer beobachten steigende USDT‑Angebote als mögliche Voraussetzung für eine Bitcoin‑Erholung (CryptoQuant).  
-- Regulatorische Entwicklungen: ASEAN+3 arbeitet an grenzüberschreitenden Krypto‑Zahlungsinitiativen; China plant bis 2027 neue Blockchain‑Identitätsvorschriften.  
-- Unternehmens‑News: Binance erhält Vorab‑Zulassung für ein Asien‑Hub in Bhutan und plant ein tokenisiertes IPO‑Programm.  
+- **Regulatorische Unsicherheit**: Massachusetts prüft ein mögliches Verbot von Krypto‑ATM‑Kiosken ab Januar – belastet das Krypto‑Umfeld.  
+- **Sicherheitsvorfälle**: Der „Pots Money IBS“-Exploit hat $5,71 M in USDT auf der BNB‑Chain geklaut, was das Vertrauen in DeFi‑Protokolle erschüttert.  
+- **Marktstimmung**: Der Fear & Greed‑Index für Krypto liegt bei 11 (Extreme Angst) trotz leichter Kursgewinne bei Bitcoin (+0,49 %) und Ethereum (+0,32 %).  
+- **Unternehmens‑ und Rechtsstreitigkeiten**: Binance‑Gründer CZ bezeichnet die Netflix‑Serie „The Altruists“ als „outrageously false“ und kündigt rechtliche Schritte an – ein Hinweis auf wachsende Rechtsrisiken im Krypto‑Sektor.
 
 **MAKRO/POLITIK**  
-- US‑Zinsentwicklung: Die 10‑Jahres‑Rendite steigt stark (+1,82 %), was das Risiko‑ und Bewertungsumfeld für Aktien beeinflusst.  
-- Internationale Spannungen: Iran blockiert erneut Schiffe im Persischen Golf, während Saudi‑Arabien seine Vision‑2030‑Ausgaben anpasst.  
-- Europäische Haushaltsdebatte: EU‑Staaten können sich nicht auf ein 1,7 Billionen‑Euro‑Budget einigen, was fiskalische Unsicherheit erzeugt.  
-
-**BEOBACHTEN**  
-- Kongress‑Hearings zu Nvidia und KI‑Regulierung – mögliche Auswirkungen auf Tech‑Aktien.  
-- Entwicklung der US‑USDT‑Supply‑Growth und deren Einfluss auf die Bitcoin‑Preisfindung.  
-- Black‑Friday‑Konsumausgaben
+- **Geopolitik**: Saudi‑geführte Koalition greift Houthi‑Ziele an, während der Iran‑Oberste Führer die Neuorganisation des Geheimdienstministeriums befiehlt – potenzielle Volatilität für Rohstoffe und Energie.  
+- **US‑Finanzpolitik**: Die Fed bleibt ein „wild card“, während Demokraten ein Steuerschlupfloch („GRATs“) für Tech‑Milliardäre ins Visier nehmen – mögliche Auswirkungen auf Unternehmensgewinne und Marktstimmung.  
+- **Internationale Rechtsstreitigkeiten**: Der Internationale G
 
 ---
-Artikel (24h): 108 | neu archiviert: 59 | Archiv gesamt: 8467
+Artikel (24h): 66 | neu archiviert: 53 | Archiv gesamt: 8520
 Quellen ohne Daten: Yahoo Finance
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
