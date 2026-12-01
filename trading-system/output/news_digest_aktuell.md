@@ -1,30 +1,30 @@
-# Markt-News 2026-11-30
+# Markt-News 2026-12-01
 
 **MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,41 %, Nasdaq 100 +0,92 %), während der DAX leicht nachgab und die Kryptomärkte weiter unter Druck standen. Risiko‑ und Sentiment‑Indizes zeigen ausgeprägte Angst, insbesondere im Krypto‑Segment.
+Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,81 %, Nasdaq 100 +1,69 %), während der DAX leicht nachgab (‑0,27 %). Die Risiko‑Stimmung bleibt angespannt: Fear & Greed‑Index für Aktien liegt bei 35 (Angst) und für Krypto bei 12 (Extreme Angst).  
 
 **AKTIEN**  
-- KI‑ und Chip‑Themen bleiben im Fokus, aber Analysten warnen, dass reines Wachstum die hohen Bewertungen nicht mehr rechtfertigt (Plexo‑Kommentar).  
-- Energie‑Aktien profitieren von Saudi‑Aramco‑Ankündigung, die Ölproduktion kurzfristig auf 12 Mio bbl/Tag zu erhöhen.  
-- Biotech‑ und Gesundheitswerte erhalten Auftrieb durch starke Kursgewinne von Crescent Biopharma und positive Ergebnisse von Lung‑Cancer‑Therapeutika.  
-- Banken‑ und Daten‑Dienstleister (z. B. europäische/asiatische Banken) planen höhere Ausgaben für Daten‑Repatriierung, was das Interesse an IT‑ und Infrastruktur‑Sektoren stärken könnte.
+- **Technologie‑ und KI‑Sektor**: Nvidia steht im Fokus nach intensiven Gesprächen mit dem Kongress und steigenden Aktienkursen, während Marvell nach einem Lumentum‑Deal‑Sorgen fällt.  
+- **Energie‑ und Infrastruktur**: US‑Haus verabschiedet ein umfassendes Genehmigungsgesetz für Energie‑ und Infrastrukturprojekte, was den Ölpreis (WTI +4,55 %) weiter nach oben treibt.  
+- **Finanz‑ und Versicherungs‑Sector**: Morgan Stanley muss wegen Verstößen gegen Swap‑Reporting zahlen; Okta zeigt trotz Umsatz‑Beat schwache Guidance.  
+- **Unternehmensnachrichten**: Berkshire Hathaway verliert ihr legendäres Oberhaupt Warren Buffett, was breitere Marktstimmung beeinflusst.  
 
 **KRYPTO**  
-- Angst‑Index (19) erreicht „Extreme Angst“, während Bitcoin und Ethereum weiter fallen (‑1,94 % bzw. ‑1,33 %).  
-- Strategische Investoren (z. B. Michael Saylor’s Strategy) erhöhen ihre Bitcoin‑Bestände trotz MSCI‑Ausstieg, was ein konträres Signal liefert.  
-- Anthropic‑Entwicklungen im KI‑Bereich werden als potenziell kryptoneutral eingestuft; ein Kryptograf betont, dass das Ergebnis keine Auswirkungen auf Bitcoin/Ethereum hat.  
-- Binance hat sein Bitcoin‑Notfall‑Fund‑Depot aufgebraucht und erweitert sein Angebot um über 1.000 Hong‑Kong‑gelistete Aktien/ETFs, was das Interesse institutioneller Anleger an breiteren Krypto‑Produktlinien zeigen könnte.
+- **Starke Angst**: Fear & Greed‑Index für Krypto bei 12 (Extreme Angst) und Bitcoin nur leicht gestiegen (+0,02 %).  
+- **Regulatorische Unsicherheit**: Fed‑Beamter Bowman warnt, dass aktuelle Stablecoin‑Regeln den GENIUS‑Act verfehlen könnten.  
+- **Markt‑Manipulation & Compliance**: Binance gibt Verzögerung bei der Entlassung eines Executives wegen verdächtiger Transfers zu.  
+- **Technologische Risiken**: Anthropic veröffentlicht Forschung zu quanten‑basierten Krypto‑Durchbrüchen, was Diskussionen über zukünftige Sicherheitsstandards auslöst.  
 
 **MAKRO/POLITIK**  
-- US‑Zinsentwicklung: Die Rendite der 10‑Jahres‑US‑Staatsanleihe steigt (+0,73 %), was auf steigende Zins­erwartungen hindeutet.  
-- Ölmarkt: Trotz kurzfristigem Produktionszuwachts von Saudi‑Aramco droht ein monatlicher Preisrückgang, da Exporte aus dem Nahen Osten zurückgehen.  
-- Politische Unsicherheit: US‑Kongress‑Hörungen zu KI‑Exportkontrollen (Nvidia) und mögliche Auswirkungen auf chinesische KI‑Entwicklungen erhöhen das geopolitische Risiko.
+- **Energie‑Politik**: US‑Kongress verabschiedet ein umfassendes Genehmigungsgesetz, das den Ausbau von Energie‑ und Infrastrukturprojekten beschleunigen soll.  
+- **Zins‑Entwicklung**: US‑10‑Jahres‑Rendite steigt um 2,66 % und trägt zur allgemeinen Marktsensitivität bei.  
+- **Regulatorische Entwicklungen im Krypto‑Bereich**: Der US‑Senat bestätigt Trump‑Nominees für die SEC, während das CFTC‑Leadership neue Herausforderungen für die Krypto‑Aufsicht mit sich bringt.  
 
 **BEOBACHTEN**  
-- **Jensen Huang vor dem
+- **Nvidia‑Kongressanhörung**: Weitere Aussagen vo
 
 ---
-Artikel (24h): 126 | neu archiviert: 126 | Archiv gesamt: 8646
+Artikel (24h): 175 | neu archiviert: 191 | Archiv gesamt: 8837
 Quellen ohne Daten: Yahoo Finance
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
