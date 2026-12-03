@@ -1,30 +1,25 @@
-# Markt-News 2026-12-01
+# Markt-News 2026-12-03
 
-**MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,81 %, Nasdaq 100 +1,69 %), während der DAX leicht nachgab (‑0,27 %). Die Risiko‑Stimmung bleibt angespannt: Fear & Greed‑Index für Aktien liegt bei 35 (Angst) und für Krypto bei 12 (Extreme Angst).  
+**MARKTLAGE:**  
+Die US‑Aktienmärkte blieben gestern weitgehend seitwärts, wobei der S&P 500 leicht nachgab (‑0,04 %) und der Nasdaq‑100 stärker fiel (‑0,57 %). In Europa zeigte sich der DAX mit fast +1 % robust, während Rohstoffe wie Gold (+1,69 %) und WTI‑Öl (+0,62 %) ebenfalls zulegten.  
 
-**AKTIEN**  
-- **Technologie‑ und KI‑Sektor**: Nvidia steht im Fokus nach intensiven Gesprächen mit dem Kongress und steigenden Aktienkursen, während Marvell nach einem Lumentum‑Deal‑Sorgen fällt.  
-- **Energie‑ und Infrastruktur**: US‑Haus verabschiedet ein umfassendes Genehmigungsgesetz für Energie‑ und Infrastrukturprojekte, was den Ölpreis (WTI +4,55 %) weiter nach oben treibt.  
-- **Finanz‑ und Versicherungs‑Sector**: Morgan Stanley muss wegen Verstößen gegen Swap‑Reporting zahlen; Okta zeigt trotz Umsatz‑Beat schwache Guidance.  
-- **Unternehmensnachrichten**: Berkshire Hathaway verliert ihr legendäres Oberhaupt Warren Buffett, was breitere Marktstimmung beeinflusst.  
+**AKTIEN:**  
+- **Tech‑ und KI‑Sektor:** Die Aussage von Nvidia‑CEO Jensen Huang vor dem Kongress und die damit verbundene Unsicherheit über mögliche Chip‑Verkäufe nach China belasteten die US‑Tech‑Aktien.  
+- **Unternehmensinsider‑Verkäufe:** Mehrere DocuSign‑Direktoren und der CRO verkauften in den letzten 24 Stunden Aktien im Wert von über 400 Tausend USD, was das Vertrauen in das Unternehmen schwächt.  
+- **Dividenden‑ und Gewinn‑Updates:** Microsoft und Prologis bestätigten Dividenden, während Snowflake trotz eines Gewinnmisses dank starkem Umsatz‑Outlook die Aktie nach oben trieb.  
+- **Branchenspezifische Bewegungen:** Hyundai eröffnete ein neues EV‑Werk in Südkorea, was den Automobil‑Sektor unterstützt; gleichzeitig drohen US‑Gesetzgeber mit Beschränkungen für chinesische Autohersteller den Markt zu belasten.  
 
-**KRYPTO**  
-- **Starke Angst**: Fear & Greed‑Index für Krypto bei 12 (Extreme Angst) und Bitcoin nur leicht gestiegen (+0,02 %).  
-- **Regulatorische Unsicherheit**: Fed‑Beamter Bowman warnt, dass aktuelle Stablecoin‑Regeln den GENIUS‑Act verfehlen könnten.  
-- **Markt‑Manipulation & Compliance**: Binance gibt Verzögerung bei der Entlassung eines Executives wegen verdächtiger Transfers zu.  
-- **Technologische Risiken**: Anthropic veröffentlicht Forschung zu quanten‑basierten Krypto‑Durchbrüchen, was Diskussionen über zukünftige Sicherheitsstandards auslöst.  
+**KRYPTO:**  
+- **Extreme Angst:** Der Fear‑&‑Greed‑Index für Krypto liegt bei 13 (Extreme Angst), getrieben von regulatorischen Unsicherheiten und dem Nvidia‑Chip‑Skandal, der auch Bitcoin unter $60 k drückte.  
+- **Regulatorische Angriffe:** Kalshi wird von Kalifornien wegen angeblicher Glücksspielelemente verklagt, während die NSA und das US‑Finanzministerium verstärkt zu post‑quantum‑Kryptografie aufrufen.  
+- **Markt‑Volatilität:** Bitcoin‑Preisprognosen von CoinShares deuten auf ein breites Band von $60 k–$90 k hin, während CryptoQuant warnt, dass ein schwaches Nachfrage‑Umfeld den Kurs auf $50 k drücken könnte.  
+- **Institutionelle Aktivitäten:** FalconX prüft eine Kapitalerhöhung für einen möglichen US‑Börsengang, und GoMining erwarb ein US‑Bitcoin‑Mining‑Projekt in Texas, was das Interesse institutioneller Investoren signalisiert.  
 
-**MAKRO/POLITIK**  
-- **Energie‑Politik**: US‑Kongress verabschiedet ein umfassendes Genehmigungsgesetz, das den Ausbau von Energie‑ und Infrastrukturprojekten beschleunigen soll.  
-- **Zins‑Entwicklung**: US‑10‑Jahres‑Rendite steigt um 2,66 % und trägt zur allgemeinen Marktsensitivität bei.  
-- **Regulatorische Entwicklungen im Krypto‑Bereich**: Der US‑Senat bestätigt Trump‑Nominees für die SEC, während das CFTC‑Leadership neue Herausforderungen für die Krypto‑Aufsicht mit sich bringt.  
-
-**BEOBACHTEN**  
-- **Nvidia‑Kongressanhörung**: Weitere Aussagen vo
+**MAKRO/POLITIK:**  
+- **Zins‑ und Rendite‑Entwicklung:** Die US‑10‑Jahres‑Rendite stieg um 0,44 % und unterstützt den
 
 ---
-Artikel (24h): 175 | neu archiviert: 191 | Archiv gesamt: 8837
+Artikel (24h): 154 | neu archiviert: 159 | Archiv gesamt: 8996
 Quellen ohne Daten: Yahoo Finance
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
