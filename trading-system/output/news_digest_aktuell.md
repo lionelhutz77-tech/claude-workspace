@@ -1,25 +1,26 @@
-# Markt-News 2026-12-03
+# Markt-News 2026-12-04
 
 **MARKTLAGE:**  
-Die US‑Aktienmärkte blieben gestern weitgehend seitwärts, wobei der S&P 500 leicht nachgab (‑0,04 %) und der Nasdaq‑100 stärker fiel (‑0,57 %). In Europa zeigte sich der DAX mit fast +1 % robust, während Rohstoffe wie Gold (+1,69 %) und WTI‑Öl (+0,62 %) ebenfalls zulegten.  
+Die Aktienmärkte zeigen heute kaum Bewegung – S&P 500 und DAX liegen nur leicht im Plus, während das Nasdaq 100 modest steigt. Im Gegensatz dazu befindet sich der Kryptomarkt in starkem Abwärtsdruck, getrieben von Angst vor quantenbasierter Kryptografie.
 
-**AKTIEN:**  
-- **Tech‑ und KI‑Sektor:** Die Aussage von Nvidia‑CEO Jensen Huang vor dem Kongress und die damit verbundene Unsicherheit über mögliche Chip‑Verkäufe nach China belasteten die US‑Tech‑Aktien.  
-- **Unternehmensinsider‑Verkäufe:** Mehrere DocuSign‑Direktoren und der CRO verkauften in den letzten 24 Stunden Aktien im Wert von über 400 Tausend USD, was das Vertrauen in das Unternehmen schwächt.  
-- **Dividenden‑ und Gewinn‑Updates:** Microsoft und Prologis bestätigten Dividenden, während Snowflake trotz eines Gewinnmisses dank starkem Umsatz‑Outlook die Aktie nach oben trieb.  
-- **Branchenspezifische Bewegungen:** Hyundai eröffnete ein neues EV‑Werk in Südkorea, was den Automobil‑Sektor unterstützt; gleichzeitig drohen US‑Gesetzgeber mit Beschränkungen für chinesische Autohersteller den Markt zu belasten.  
+**AKTIEN**  
+- **KI‑Sektor unter Druck:** Sorgen über OpenAI‑Umsatzziele und allgemeine AI‑Risiken lassen asiatische Indizes und Technologie‑Aktien fallen.  
+- **Insider‑Verkäufe:** Mehrere Führungskräfte (z. B. Guardant Health, Tutor Perini, Life Time, WEX) haben in den letzten 24 Stunden große Aktienpakete verkauft, was das Vertrauen in die jeweiligen Unternehmen schwächt.  
+- **Defensiv‑ und Konsum‑Aktien:** Omnicom kündigt eine Dividende an, während ServiceTitan ein starkes Umsatz‑Forecast präsentiert – potenzielle Aufwärts‑Treiber im Kommunikations‑ und Service‑Sektor.  
+- **Rohstoff‑ und Energie‑Sektor:** Gold und WTI‑Öl haben beide nachgelassen, wobei Gold durch ungewöhnliche Marktbewegungen („Gold has taken a turn for the weird“) zusätzlich belastet wird.  
 
-**KRYPTO:**  
-- **Extreme Angst:** Der Fear‑&‑Greed‑Index für Krypto liegt bei 13 (Extreme Angst), getrieben von regulatorischen Unsicherheiten und dem Nvidia‑Chip‑Skandal, der auch Bitcoin unter $60 k drückte.  
-- **Regulatorische Angriffe:** Kalshi wird von Kalifornien wegen angeblicher Glücksspielelemente verklagt, während die NSA und das US‑Finanzministerium verstärkt zu post‑quantum‑Kryptografie aufrufen.  
-- **Markt‑Volatilität:** Bitcoin‑Preisprognosen von CoinShares deuten auf ein breites Band von $60 k–$90 k hin, während CryptoQuant warnt, dass ein schwaches Nachfrage‑Umfeld den Kurs auf $50 k drücken könnte.  
-- **Institutionelle Aktivitäten:** FalconX prüft eine Kapitalerhöhung für einen möglichen US‑Börsengang, und GoMining erwarb ein US‑Bitcoin‑Mining‑Projekt in Texas, was das Interesse institutioneller Investoren signalisiert.  
+**KRYPTO**  
+- **Quantentechnologie‑Angst:** Mehrere Artikel (FT, CoinDesk, Decrypt) berichten über wachsende Sorgen, dass zukünftige Quantencomputer die aktuelle Kryptografie gefährden könnten – der Hauptgrund für den starken Bitcoin‑ und Ethereum‑Verfall.  
+- **Kurzpositionen‑Abdeckung:** JPMorgan weist darauf hin, dass Short‑Cover‑Käufe bei Bitcoin beginnen, was jedoch noch nicht ausreicht, um den Abwärtstrend zu stoppen.  
+- **Post‑Quantum‑Roadmaps:** Ethereum, Solana und andere Chains arbeiten an quanten‑sicheren Upgrades, während Bitcoin‑Core bis Anfang 2027 ein Fix‑Proposal plant.  
+- **Markt‑Panik:** Der Fear‑&‑Greed‑Index für Krypto liegt bei 6 (Extreme Angst), was zu erhöhten Volatilitäten und möglichen Liquiditätsengpässen führt.  
 
-**MAKRO/POLITIK:**  
-- **Zins‑ und Rendite‑Entwicklung:** Die US‑10‑Jahres‑Rendite stieg um 0,44 % und unterstützt den
+**MAKRO/POLITIK**  
+- **Indien erhöht Leitzins:** Die indische Zentralbank hebt die Politikrate überraschend um 50 Basispunkte, was globale Risikobereitschaft dämpft.  
+- **US‑Arbeitsmarktdaten in Aussicht:** Der bevorstehende November‑Jobs‑Report könnte die Richtung der US‑Zins‑Erwartungen und
 
 ---
-Artikel (24h): 154 | neu archiviert: 159 | Archiv gesamt: 8996
+Artikel (24h): 179 | neu archiviert: 167 | Archiv gesamt: 9163
 Quellen ohne Daten: Yahoo Finance
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
