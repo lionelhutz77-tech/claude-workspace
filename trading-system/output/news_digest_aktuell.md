@@ -1,30 +1,31 @@
-# Markt-News 2026-12-23
+# Markt-News 2026-12-24
 
 **MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,66 %, Nasdaq 100 +0,26 %), während der DAX besonders stark zulegte (+2,04 %). Kryptowährungen und Öl blieben dagegen schwach (Bitcoin ‑1,74 %, Ethereum ‑1,70 %, WTI ‑3,28 %).  
+Die wichtigsten Indizes haben über Nacht weiter zugelegt – S&P 500 +0,82 %, Nasdaq 100 +1,22 % und DAX +1,41 % – während Rohöl leicht rückläufig ist (WTI ‑0,21 %). Der Kryptomarkt zeigt mit Bitcoin +2,68 % und Ethereum +2,50 % die stärkste Performance, jedoch bleibt die Stimmung extrem ängstlich (Fear & Greed Krypto 13).  
 
 **AKTIEN**  
-- **AI‑ und Chip‑Sektor**: Nvidia‑Investitionen und US‑Chip‑Export‑Debatte halten die Branche im Fokus; BofA sieht Wachstumspotenzial im KI‑Cyber‑Security‑Segment.  
-- **Halbleiter‑ und Rare‑Earth‑Aktien**: Qnity Electronics investiert in Taiwan, Rare‑Earth‑Aktien steigen wegen US‑Chip‑Beschränkungen und chinesischer Gegenmaßnahmen.  
-- **Immobilien/REITs**: Citigroup erhöht Gewichtungen im REIT‑Portfolio; deutsche Wohnimmobilienpreise fallen erstmals seit zwei Jahren.  
-- **Unternehmensspezifisch**: Disney‑Zielpreis‑Anhebung, Viatris‑FDA‑Zulassung, Hub Group‑Absturz nach Accounting‑Unsicherheit.  
+- Dividenden‑Ankündigungen von mehreren Tuttle‑Capital‑ETFs (Space Industry, Innovation 100, Photonics, Memory Stack) treiben kurzfristig das Interesse an Income‑ETFs.  
+- Der „Santa‑Claus‑Rally“‑Diskurs (MarketWatch) unterstützt die positive Stimmung an den US‑Börsen.  
+- Analysten‑Ratings: Visteon (Buy, Ziel $124) und Churchill Downs (Target $140) könnten Sektor‑Rotationen hin zu Automobil‑ und Freizeit‑Aktien begünstigen.  
+- Handels‑ und Rohstoff‑News (z. B. US‑Treasury‑Regeln für Stablecoins, steigende Gold‑ und Silber‑Aufwärts‑Set‑Ups) stärken defensive und inflationsgeschützte Positionen.  
 
 **KRYPTO**  
-- **Quantum‑Risiko**: Anthropic‑Forschung und Zcash‑/Bitcoin‑Sprünge zeigen Marktreaktion auf post‑quantum‑Kryptografie‑Entwicklungen.  
-- **Sicherheitsvorfälle**: Paribu meldet Hot‑Wallet‑Diebstahl von 13,6 Mio. $, während US‑Gesetzgeber Druck auf Krypto‑ und Finanzfirmen wegen Quantum‑Readiness ausübt.  
-- **Regulatorische Bewegungen**: Frankreich plant Token‑Börse bis 2030, US‑Gesetzgeber fordert post‑quantum‑Standards, VanEck und Circle positionieren sich im Stable‑Coin‑Reserve‑Geschäft.  
-- **Marktvolatilität**: Bitcoin pendelt um 45 k$, während Chip‑Aktien fallen und Anleger auf US‑Inflationsdaten warten.  
+- Bitcoin und Ethereum profitieren von einem US‑China‑Handelsfrieden (CoinTelegraph) und steigen stark, trotz extrem ängstlicher Marktstimmung.  
+- Regulatorische Entwicklungen: US‑Treasury finalisiert Aufsicht über Stablecoins; OCC prüft Lockerungen im Rahmen des GENIUS‑Acts.  
+- Sicherheits‑News: Singapore‑Polizei und Tether erholen $3,8 M gestohlene Krypto in nur 6 Stunden.  
+- Infrastruktur‑Risiken: Evernode kündigt Shutdown nach Hack an, was das Vertrauen in kleinere Projekte belastet.  
 
 **MAKRO/POLITIK**  
-- **Zins‑ und Rendite‑Entwicklung**: US‑10‑Jahres‑Rendite steigt (+0,62 %), während US‑ und europäische Anleiherenditen leicht anziehen vor wichtigen Inflationsdaten.  
-- **Geopolitik**: IEA warnt vor langfristigen Energie‑Schocks durch den Iran‑Krieg; US‑ und chinesische Spannungen um KI‑Chip‑Export‑Gesetz könnten Handel eskalieren.  
-- **Fiskal‑ und Steuer‑Themen**: IMF warnt vor untragbarer ukrainischer Verschuldung; US‑Steuer‑ und Einwanderungs‑Beschränkungen könnten rund 700 000 Steuerzahler betreffen.  
+- US‑Zins‑Erwartungen steigen (US‑10J‑Rendite +0,34 %), getrieben durch anhaltende Inflation und bevorstehende Fed‑Entscheidungen.  
+- US‑China‑Handelsfrieden wird um weitere sechs Monate verlängert, was die globale Risiko‑Appetit stärkt.  
+- US‑Treasury arbeitet an Stablecoin‑Aufsicht, ein Schritt, der langfristig die Integration von Krypto in das Finanzsystem beeinflussen könnte.  
 
 **BEOBACHTEN**  
-- **US‑Inflationsdaten (PCE)**
+- **Fed‑Zinsentscheid** (nächste Woche) – weitere Bewegungen in US‑Aktien und Krypto möglich.  
+- **Dividenden‑Auszahlungstermine** der Tuttle‑Capital‑ETFs – könnten kurzfristige Kursimpulse in Income‑S
 
 ---
-Artikel (24h): 133 | neu archiviert: 97 | Archiv gesamt: 11208
+Artikel (24h): 127 | neu archiviert: 95 | Archiv gesamt: 11303
 Quellen ohne Daten: Yahoo Finance, CoinDesk
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
