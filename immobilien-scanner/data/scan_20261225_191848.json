@@ -1,0 +1,1459 @@
+[
+  {
+    "adresse": "Portfolio für Entwickler und Strategen: 7 Mehrfamilienhäuser in Essen  [Essen]",
+    "kaufpreis": 2995000,
+    "wohnungen": 2,
+    "baujahr": 2,
+    "groesse_qm": 2,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "KL Immobilien",
+    "link": "https://kl-immo-web.de/produkt/portfolio-fuer-entwickler-und-strategen-7-mehrfamilienhaeuser-in-essen-und-oberhausen-2/",
+    "brutto_rendite": 0.8,
+    "netto_cashflow": -8580.0,
+    "netto_rendite": -17.2,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [
+      "Baujahr vor 1950: Keller-Risiko",
+      "Niedrige Rendite: 0.8%",
+      "Wohnflaeche unplausibel/fehlend: Kosten mit ~70 m² je Einheit geschaetzt"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 5,
+      "empfehlung": "Brutto 0.8%, Cashflow -8580€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Sorgfältiger Eigentümer sucht sorgfältigen Nachfolger für 3 Mehrfamili [Oberhausen/Umgebung]",
+    "kaufpreis": 2835000,
+    "wohnungen": 24,
+    "baujahr": 2,
+    "groesse_qm": 3,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "KL Immobilien",
+    "link": "https://kl-immo-web.de/produkt/sorgfaeltiger-eigentuemer-sucht-sorgfaeltigen-nachfolger-fuer-3-mehrfamilienhaeuser-mit-24-wohnungen/",
+    "brutto_rendite": 9.7,
+    "netto_cashflow": 7826.0,
+    "netto_rendite": 16.6,
+    "monatsmiete_angenommen": 22800,
+    "anzahl_parteien": 24,
+    "rote_flaggen": [
+      "Baujahr vor 1950: Keller-Risiko",
+      "Wohnflaeche unplausibel/fehlend: Kosten mit ~70 m² je Einheit geschaetzt"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 65,
+      "empfehlung": "Brutto 9.7%, Cashflow 7826€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Investmentchance für Strategen: 3 Häuser – 16 Wohnungen – 15 Balkone | [Oberhausen/Umgebung]",
+    "kaufpreis": 1269000,
+    "wohnungen": 16,
+    "baujahr": 2,
+    "groesse_qm": 2,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 10,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "KL Immobilien",
+    "link": "https://kl-immo-web.de/produkt/investmentchance-fuer-strategen-3-haeuser-16-wohnungen-15-balkone-einstiegsmieten-ab-445-eur-m%c2%b2/",
+    "brutto_rendite": 14.4,
+    "netto_cashflow": 7274.0,
+    "netto_rendite": 34.4,
+    "monatsmiete_angenommen": 15200,
+    "anzahl_parteien": 16,
+    "rote_flaggen": [
+      "Baujahr vor 1950: Keller-Risiko",
+      "Wohnflaeche unplausibel/fehlend: Kosten mit ~70 m² je Einheit geschaetzt"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 70,
+      "empfehlung": "Brutto 14.4%, Cashflow 7274€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Freistehendes Zweifamilienhaus - mieterfrei -zur freien Gestaltung! [Oberhausen/Umgebung]",
+    "kaufpreis": 369000,
+    "wohnungen": 2,
+    "baujahr": 2,
+    "groesse_qm": 500,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "KL Immobilien",
+    "link": "https://kl-immo-web.de/produkt/freistehendes-zweifamilienhaus-mieterfrei-zur-freien-gestaltung/",
+    "brutto_rendite": 6.2,
+    "netto_cashflow": -367.0,
+    "netto_rendite": -6.0,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [
+      "Baujahr vor 1950: Keller-Risiko"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 30,
+      "empfehlung": "Brutto 6.2%, Cashflow -367€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Vierfamilienhaus: 95,77 m² & 82,32 m² & 75,84 m² & 54,66 m². Terrasse, [Oberhausen/Umgebung]",
+    "kaufpreis": 375000,
+    "wohnungen": 4,
+    "baujahr": 2,
+    "groesse_qm": 202,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "KL Immobilien",
+    "link": "https://kl-immo-web.de/produkt/vierfamilienhaus-9577-m%c2%b2-8232-m%c2%b2-7584-m%c2%b2-5466-m%c2%b2-terrasse-garten-balkon/",
+    "brutto_rendite": 12.2,
+    "netto_cashflow": 1713.0,
+    "netto_rendite": 27.4,
+    "monatsmiete_angenommen": 3800,
+    "anzahl_parteien": 4,
+    "rote_flaggen": [
+      "Baujahr vor 1950: Keller-Risiko"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 70,
+      "empfehlung": "Brutto 12.2%, Cashflow 1713€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Blömker! Attraktives Zweifamilienhaus mit vielseitigen Wohnmöglichkeit [Dorsten]",
+    "kaufpreis": 429000,
+    "wohnungen": 2,
+    "baujahr": 1988,
+    "groesse_qm": 155,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Blömker Immobilien",
+    "link": "https://bloemker-immobilien.de/immobilien/haus-zweifamilienhaus-in-dorsten-kaufen-4910/",
+    "brutto_rendite": 5.3,
+    "netto_cashflow": -50.0,
+    "netto_rendite": -0.7,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 45,
+      "empfehlung": "Brutto 5.3%, Cashflow -50€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Blömker! Gepflegte 3,5 Raum Erdgeschosswohnung mit Terrasse & Garten i [Gladbeck]",
+    "kaufpreis": 149000,
+    "wohnungen": 1,
+    "baujahr": 1975,
+    "groesse_qm": 84,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "Blömker Immobilien",
+    "link": "https://bloemker-immobilien.de/immobilien/wohnung-eigentumswohnung-erdgeschosswohnung-in-gladbeck-kaufen-4396/",
+    "brutto_rendite": 5.4,
+    "netto_cashflow": -78.0,
+    "netto_rendite": -3.1,
+    "monatsmiete_angenommen": 672.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 35,
+      "empfehlung": "Brutto 5.4%, Cashflow -78€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Blömker! Großzügige DG-Wohnung mit Garage & Option zur Teilung in Glad [Gladbeck]",
+    "kaufpreis": 199000,
+    "wohnungen": 1,
+    "baujahr": 1992,
+    "groesse_qm": 104,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "Blömker Immobilien",
+    "link": "https://bloemker-immobilien.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-gladbeck-kaufen-4561/",
+    "brutto_rendite": 5.0,
+    "netto_cashflow": -135.0,
+    "netto_rendite": -4.1,
+    "monatsmiete_angenommen": 832.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 35,
+      "empfehlung": "Brutto 5.0%, Cashflow -135€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Besonderes Dreifamilienhaus mit Traumgarten und sieben Garag [Bottrop/Marl]",
+    "kaufpreis": 1350000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 459,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "C",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/besonderes-dreifamilienhaus-mit-traumgarten-und-sieben-garagen/",
+    "brutto_rendite": 2.5,
+    "netto_cashflow": -2749.0,
+    "netto_rendite": -12.2,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [
+      "Niedrige Rendite: 2.5%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 35,
+      "empfehlung": "Brutto 2.5%, Cashflow -2749€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "-RESERVIERT- Dachgeschoss-Wohnung mit Stellplatz in Bottrop [Bottrop/Marl]",
+    "kaufpreis": 89000,
+    "wohnungen": 1,
+    "baujahr": 2000,
+    "groesse_qm": 59,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": false,
+    "merkmal_garage": 1,
+    "energieklasse": "G",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/dachgeschoss-wohnung-mit-stellplatz-in-bottrop/",
+    "brutto_rendite": 6.4,
+    "netto_cashflow": -15.0,
+    "netto_rendite": -1.0,
+    "monatsmiete_angenommen": 472.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 35,
+      "empfehlung": "Brutto 6.4%, Cashflow -15€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "-PROVISIONSFREI- Dreifamilienhaus mit großem Grundstück in M [Bottrop/Marl]",
+    "kaufpreis": 429000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 247,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": false,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/dreifamilienhaus-mit-grossem-grundstueck-in-marl-brassert/",
+    "brutto_rendite": 8.0,
+    "netto_cashflow": 639.0,
+    "netto_rendite": 8.9,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 70,
+      "empfehlung": "Brutto 8.0%, Cashflow 639€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Eigentumswohnung mit großem Wohn- und Essbereich und Terrass [Bottrop/Marl]",
+    "kaufpreis": 179000,
+    "wohnungen": 1,
+    "baujahr": 2000,
+    "groesse_qm": 80,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/eigentumswohnung-mit-grossem-wohn-und-essbereich-und-terrasse-in-bottrop-grafenwald/",
+    "brutto_rendite": 4.3,
+    "netto_cashflow": -200.0,
+    "netto_rendite": -6.7,
+    "monatsmiete_angenommen": 640.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 40,
+      "empfehlung": "Brutto 4.3%, Cashflow -200€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Maisonette mit großem Südwestbalkon [Bottrop/Marl]",
+    "kaufpreis": 255000,
+    "wohnungen": 1,
+    "baujahr": 2000,
+    "groesse_qm": 93,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "D",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/maisonette-mit-grossem-suedwestbalkon/",
+    "brutto_rendite": 3.5,
+    "netto_cashflow": -382.0,
+    "netto_rendite": -9.0,
+    "monatsmiete_angenommen": 744.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)",
+      "Niedrige Rendite: 3.5%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 30,
+      "empfehlung": "Brutto 3.5%, Cashflow -382€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "-RESERVIERT- Mehrfamilienhaus mit Gartenparzellen, sieben Ga [Bottrop/Marl]",
+    "kaufpreis": 500000,
+    "wohnungen": 5,
+    "baujahr": 2000,
+    "groesse_qm": 322,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": false,
+    "merkmal_garage": 1,
+    "energieklasse": "E",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/mehrfamilienhaus-mit-gartenparzellen-sieben-garagen-und-nachbargrundstueck/",
+    "brutto_rendite": 11.4,
+    "netto_cashflow": 1943.0,
+    "netto_rendite": 23.3,
+    "monatsmiete_angenommen": 4750,
+    "anzahl_parteien": 5,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 80,
+      "empfehlung": "Brutto 11.4%, Cashflow 1943€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Renditestarke Kapitalanlage: 7 Wohnungen, 1 Gewerbe und 1 Ga [Bottrop/Marl]",
+    "kaufpreis": 869000,
+    "wohnungen": 7,
+    "baujahr": 2000,
+    "groesse_qm": 415,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/renditestarke-kapitalanlage-7-wohnungen-1-gewerbe-und-1-garagenhof/",
+    "brutto_rendite": 9.2,
+    "netto_cashflow": 2226.0,
+    "netto_rendite": 15.4,
+    "monatsmiete_angenommen": 6650,
+    "anzahl_parteien": 7,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 100,
+      "empfehlung": "Brutto 9.2%, Cashflow 2226€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Traumhafte ETW mit Aufzug, Einbauküche, Garage & Stellplatz [Bottrop/Marl]",
+    "kaufpreis": 569000,
+    "wohnungen": 1,
+    "baujahr": 2000,
+    "groesse_qm": 134,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "EINZELWOHNUNG",
+    "ist_einzelwohnung": true,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/traumhafte-etw-mit-aufzug-einbaukueche-garage-stellplatz/",
+    "brutto_rendite": 2.3,
+    "netto_cashflow": -1205.0,
+    "netto_rendite": -12.7,
+    "monatsmiete_angenommen": 1072.0,
+    "anzahl_parteien": 1,
+    "rote_flaggen": [
+      "Einzelne Eigentumswohnung (nur 1 Partei, kein ganzes Haus)",
+      "Niedrige Rendite: 2.3%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 30,
+      "empfehlung": "Brutto 2.3%, Cashflow -1205€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Wohn- und Geschäftshaus mit 8 Einheiten im Eigen [Bottrop/Marl]",
+    "kaufpreis": 599000,
+    "wohnungen": 8,
+    "baujahr": 2000,
+    "groesse_qm": 355,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "D",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/wohn-und-geschaeftshaus-mit-8-einheiten-im-eigen/",
+    "brutto_rendite": 15.2,
+    "netto_cashflow": 4043.0,
+    "netto_rendite": 40.5,
+    "monatsmiete_angenommen": 7600,
+    "anzahl_parteien": 8,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 100,
+      "empfehlung": "Brutto 15.2%, Cashflow 4043€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Wohnhaus mit zwei Hallen und einem Büro in in Bottrop-Grafen [Bottrop/Marl]",
+    "kaufpreis": 730000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 225,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/wohn-und-gewerbeensemble-mit-zwei-hallen-in-bottrop-grafenwald-2/",
+    "brutto_rendite": 4.7,
+    "netto_cashflow": -331.0,
+    "netto_rendite": -2.7,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 45,
+      "empfehlung": "Brutto 4.7%, Cashflow -331€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Zwei Hallen + Büro und Wohnhaus in Bottrop-Grafenwald [Bottrop/Marl]",
+    "kaufpreis": 730000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/wohn-und-gewerbeensemble-mit-zwei-hallen-in-bottrop-grafenwald/",
+    "brutto_rendite": 3.1,
+    "netto_cashflow": -970.0,
+    "netto_rendite": -8.0,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [
+      "Niedrige Rendite: 3.1%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 35,
+      "empfehlung": "Brutto 3.1%, Cashflow -970€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Zweifamilienhaus in ruhiger Lage mit viel Potential [Bottrop/Marl]",
+    "kaufpreis": 379000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 187,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "G",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/zweifamilienhaus-in-ruhiger-lage-mit-viel-potential/",
+    "brutto_rendite": 6.0,
+    "netto_cashflow": 69.0,
+    "netto_rendite": 1.1,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 50,
+      "empfehlung": "Brutto 6.0%, Cashflow 69€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Zweifamilienhaus mit Studio und 2 Garagen im Kalten Eigen [Bottrop/Marl]",
+    "kaufpreis": 569000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 255,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "G",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/zweifamilienhaus-mit-studio-und-2-garagen-im-kalten-eigen/",
+    "brutto_rendite": 4.0,
+    "netto_cashflow": -666.0,
+    "netto_rendite": -7.0,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 30,
+      "empfehlung": "Brutto 4.0%, Cashflow -666€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Zweifamilienhaus + Studio auf einem großzügigen Grundstück i [Bottrop/Marl]",
+    "kaufpreis": 550000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 190,
+    "renovierungen": "",
+    "merkmal_garten": true,
+    "merkmal_balkon": true,
+    "merkmal_garage": 1,
+    "energieklasse": "D",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "van Oepen",
+    "link": "https://immobilien-vanoepen.de/immobilien/zweifamilienhaus-studio-auf-einem-grosszuegigen-grundstueck-in-waldnaehe/",
+    "brutto_rendite": 4.1,
+    "netto_cashflow": -505.0,
+    "netto_rendite": -5.5,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 45,
+      "empfehlung": "Brutto 4.1%, Cashflow -505€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Marienkirche, Oberhausen (46047)",
+    "kaufpreis": 256000,
+    "wohnungen": 4,
+    "baujahr": 2000,
+    "groesse_qm": 263,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "12",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/0d920598-e0b1-41a8-b92a-33e4ac3baf4b",
+    "brutto_rendite": 17.8,
+    "netto_cashflow": 2018.0,
+    "netto_rendite": 47.3,
+    "monatsmiete_angenommen": 3800,
+    "anzahl_parteien": 4,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 17.8%, Cashflow 2018€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Schlad, Oberhausen (46047)",
+    "kaufpreis": 319000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 166,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "8",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/08e4565b-2ca2-4082-a2d3-c19f9a0466f1",
+    "brutto_rendite": 7.1,
+    "netto_cashflow": 301.0,
+    "netto_rendite": 5.7,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 50,
+      "empfehlung": "Brutto 7.1%, Cashflow 301€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Eisenheim, Oberhausen (46117)",
+    "kaufpreis": 169000,
+    "wohnungen": 4,
+    "baujahr": 2000,
+    "groesse_qm": 246,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "1",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/4ff6d049-fef4-4a0c-af37-dea9affc0a32",
+    "brutto_rendite": 27.0,
+    "netto_cashflow": 2334.0,
+    "netto_rendite": 82.9,
+    "monatsmiete_angenommen": 3800,
+    "anzahl_parteien": 4,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 27.0%, Cashflow 2334€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Osterfeld-Ost, Oberhausen (46117)",
+    "kaufpreis": 399000,
+    "wohnungen": 4,
+    "baujahr": 2000,
+    "groesse_qm": 278,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "9",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/f840be71-2da7-406a-a7bf-6dbd873e8264",
+    "brutto_rendite": 11.4,
+    "netto_cashflow": 1519.0,
+    "netto_rendite": 22.8,
+    "monatsmiete_angenommen": 3800,
+    "anzahl_parteien": 4,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 11.4%, Cashflow 1519€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Altstadt-Süd, Oberhausen (46045)",
+    "kaufpreis": 349000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 216,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "1",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/d4261e1a-8a7d-48b0-943b-b770c64a0883",
+    "brutto_rendite": 9.8,
+    "netto_cashflow": 952.0,
+    "netto_rendite": 16.4,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 75,
+      "empfehlung": "Brutto 9.8%, Cashflow 952€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Styrum, Oberhausen (46045)",
+    "kaufpreis": 425000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 212,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "8",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/e08ea25e-e51f-43c3-b196-52e7f4751ffc",
+    "brutto_rendite": 8.0,
+    "netto_cashflow": 705.0,
+    "netto_rendite": 10.0,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 75,
+      "empfehlung": "Brutto 8.0%, Cashflow 705€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Osterfeld-West, Oberhausen (46117)",
+    "kaufpreis": 330000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "12",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/696406ec-e264-46aa-ad7f-1916d04c3cc1",
+    "brutto_rendite": 6.9,
+    "netto_cashflow": 363.0,
+    "netto_rendite": 6.6,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 50,
+      "empfehlung": "Brutto 6.9%, Cashflow 363€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Alstaden-West, Oberhausen (46049)",
+    "kaufpreis": 1290000,
+    "wohnungen": 12,
+    "baujahr": 2000,
+    "groesse_qm": 810,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "30",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/0c313128-a175-459e-8df1-28dd42c9dd1f",
+    "brutto_rendite": 10.6,
+    "netto_cashflow": 4363.0,
+    "netto_rendite": 20.3,
+    "monatsmiete_angenommen": 11400,
+    "anzahl_parteien": 12,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 10.6%, Cashflow 4363€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Heide, Oberhausen (46117)",
+    "kaufpreis": 338000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/551f6df6-dc92-41cb-bfb2-244bd874c34d",
+    "brutto_rendite": 6.7,
+    "netto_cashflow": 336.0,
+    "netto_rendite": 6.0,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 50,
+      "empfehlung": "Brutto 6.7%, Cashflow 336€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Stadtmitte, Oberhausen (46149)",
+    "kaufpreis": 329000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "8",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/1f5e8acd-f8cf-4660-b43c-bd3a9131327c",
+    "brutto_rendite": 6.9,
+    "netto_cashflow": 366.0,
+    "netto_rendite": 6.7,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 50,
+      "empfehlung": "Brutto 6.9%, Cashflow 366€"
+    },
+    "kategorie_family": {
+      "qualifiziert": true,
+      "score": 40,
+      "empfehlung": "Zentral 46149, fuer Familie geeignet"
+    }
+  },
+  {
+    "adresse": "Osterfeld-Ost, Oberhausen (46119)",
+    "kaufpreis": 598000,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/cd04a019-1edb-4a81-8014-8a2090ecd1a0",
+    "brutto_rendite": 3.8,
+    "netto_cashflow": -530.0,
+    "netto_rendite": -5.3,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [
+      "Niedrige Rendite: 3.8%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 20,
+      "empfehlung": "Brutto 3.8%, Cashflow -530€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Neumühl, Duisburg (47167)",
+    "kaufpreis": 329000,
+    "wohnungen": 4,
+    "baujahr": 2000,
+    "groesse_qm": 252,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "1",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/fd6d1cbb-967c-45d3-a383-440d068ee29a",
+    "brutto_rendite": 13.9,
+    "netto_cashflow": 1791.0,
+    "netto_rendite": 32.7,
+    "monatsmiete_angenommen": 3800,
+    "anzahl_parteien": 4,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 13.9%, Cashflow 1791€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Sterkrade-Nord, Oberhausen (46147)",
+    "kaufpreis": 629000,
+    "wohnungen": 3,
+    "baujahr": 2000,
+    "groesse_qm": 187,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "7",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/77a3fd94-0f47-46a1-b2f6-6ee45af7a3dd",
+    "brutto_rendite": 5.4,
+    "netto_cashflow": 62.0,
+    "netto_rendite": 0.6,
+    "monatsmiete_angenommen": 2850,
+    "anzahl_parteien": 3,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 40,
+      "empfehlung": "Brutto 5.4%, Cashflow 62€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Borbeck, Oberhausen (46117)",
+    "kaufpreis": 690000,
+    "wohnungen": 6,
+    "baujahr": 2000,
+    "groesse_qm": 452,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "24",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/477f430c-970c-4da6-8f07-393bd2d7ad8a",
+    "brutto_rendite": 9.9,
+    "netto_cashflow": 1941.0,
+    "netto_rendite": 16.9,
+    "monatsmiete_angenommen": 5700,
+    "anzahl_parteien": 6,
+    "rote_flaggen": [],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": true,
+      "score": 85,
+      "empfehlung": "Brutto 9.9%, Cashflow 1941€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 0,
+      "empfehlung": "Nicht zentral"
+    }
+  },
+  {
+    "adresse": "Alsfeld, Oberhausen (46149)",
+    "kaufpreis": 881900,
+    "wohnungen": 2,
+    "baujahr": 2000,
+    "groesse_qm": 100,
+    "renovierungen": "",
+    "merkmal_garten": false,
+    "merkmal_balkon": false,
+    "merkmal_garage": 0,
+    "energieklasse": "",
+    "zimmer": "10",
+    "objekt_typ": "MFH",
+    "ist_einzelwohnung": false,
+    "quelle": "Immowelt/Immonet",
+    "link": "https://www.immowelt.de/expose/6fe54b3b-8cb8-45ec-91fc-a35cb3d79848",
+    "brutto_rendite": 2.6,
+    "netto_cashflow": -1477.0,
+    "netto_rendite": -10.0,
+    "monatsmiete_angenommen": 1900,
+    "anzahl_parteien": 2,
+    "rote_flaggen": [
+      "Niedrige Rendite: 2.6%"
+    ],
+    "positive_merkmale": [
+      "Garage",
+      "Garten",
+      "Balkon",
+      "Renoviert"
+    ],
+    "kategorie_profit": {
+      "qualifiziert": false,
+      "score": 20,
+      "empfehlung": "Brutto 2.6%, Cashflow -1477€"
+    },
+    "kategorie_family": {
+      "qualifiziert": false,
+      "score": 10,
+      "empfehlung": "Zentral 46149, fuer Familie geeignet"
+    }
+  }
+]
