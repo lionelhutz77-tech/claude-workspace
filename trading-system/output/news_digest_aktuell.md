@@ -1,31 +1,26 @@
-# Markt-News 2026-12-27
+# Markt-News 2026-12-28
 
 **MARKTLAGE**  
-Die wichtigsten Indizes notierten im Tagesverlauf leicht im Plus – S&P 500 +0,71 %, Nasdaq 100 +0,50 % und DAX +1,41 % – während Rohöl (WTI) mit –0,81 % fiel. Der Fear‑&‑Greed‑Index für Aktien liegt bei 54 (neutral), für Krypto jedoch bei 16 (extreme Angst).  
+Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,71 %, Nasdaq 100 +0,50 %), während die wichtigsten Krypto‑Assets weiter unter Druck standen (Bitcoin ‑1,39 %, Ethereum ‑2,31 %). Der Goldpreis fiel leicht, das Öl (WTI) legte dagegen zu.
 
 **AKTIEN**  
-- **Value‑Aktien** schlagen Growth‑Aktien laut FT mit der breitesten Margin‑Differenz seit Jahrzehnten.  
-- **Biotech‑Sektor** rückt in den Fokus: UBS präsentiert Top‑Small‑ und Mid‑Cap‑Biotech‑Picks für 2027.  
-- **Automobil‑ und Zulieferer‑Industrie** steht unter Druck, da chinesische „Look‑alike“-Fahrzeuge westliche Hersteller herausfordern (CNBC).  
-- **Energie‑ und Rohstoff‑Aktien** könnten durch die Hormuz‑Angriffe und die damit verbundenen Ölspills (FT) sowie den Rückgang des WTI‑Preises belastet werden.  
+- **Dividenden‑ und Ausschüttungs‑News**: Mehrere WisdomTree‑Fonds (MidCap, LargeCap, High‑Dividend) geben Quartals‑Dividenden bekannt – ein positiver Signal‑Treiber für Income‑Investoren.  
+- **Einzel‑ und Sektor‑Bewegungen**: UAMY, USAR, UUUU, CRML, AGLT und weitere wurden als größte Tages‑Mover genannt; gleichzeitig droht Virax Biolabs wegen Konsolidierung einer Börsen‑Liste mit einem Delisting.  
+- **Energie‑ und Infrastruktur‑Deals**: Metlen verkauft 1 000 MW Speicherprojekte, Cadeler gewinnt einen Wind‑Fundament‑Auftrag (200‑300 Mio €) und Service Properties Trust refinanziert seine Kreditlinie mit 525 Mio $.  
+- **Technologie‑ und KI‑Entwicklungen**: Apollo prognostiziert ein mehr‑fache Wachstum der US‑AI‑Rechenkapazität bis 2028; Quantum X Labs erhält ein Patent für KI‑Quanten‑Fehlerkorrektur – beides könnte langfristig Tech‑Bewertungen stützen.
 
 **KRYPTO**  
-- Der Kryptomarkt befindet sich in starkem Angst‑Modus (Fear‑&‑Greed 16) trotz leichter Kursgewinne bei Bitcoin (+0,93 %) und Ethereum (+0,79 %).  
-- **Sicherheitsvorfälle** dominieren die Schlagzeilen: Hacks bei über 50 chinesischen Zahlungsfirmen, ein Weihnachts‑Hack bei Coinbase (Verlust von 86 Mio. $) und ein Angriff nordkoreanischer Hacker auf Binance‑Mitarbeiter.  
-- **Regulatorische Entwicklungen**: EU‑MiCA‑Register zeigt nach zweijährigem Rollout erste Schwächen (CoinTelegraph).  
-- **Marktstimmung**: Trotz Bitcoin‑Annäherung an 50 000 $ bleibt das Sentiment gedämpft (Investing.com).  
+- **Extreme Angst‑Stimmung**: Fear & Greed‑Index für Krypto liegt bei 13 (Extreme Angst).  
+- **Regulatorische Aktivitäten**: Vietnam vergibt die erste Krypto‑Börsenlizenz (SCEX); Südkorea plant für 2027 quantum‑resistente Prüfungen für Krypto‑Listings.  
+- **Sicherheits‑ und Infrastruktur‑Probleme**: eCash meldet einen Breach, der Seed‑Phrasen preisgeben könnte; China warnt vor Malware, die Krypto‑Mining‑Hardware von AI‑Entwicklern angreift.  
+- **Markt‑Liquidität**: Bitcoin‑Mining‑Schwierigkeitsgrad fällt um 5,9 % – das erste Jahr mit rückläufiger Schwierigkeit seit 2026; Bitcoin‑ETFs verzeichnen am Weihnachtsabend ein Volumen‑Rückprall von 282 Mio $.
 
 **MAKRO/POLITIK**  
-- **Nahost‑Spannungen**: Israel führt nach dem Tod eines Hisbollah‑Kommandanten weitere Luftschläge im Osten Libanons durch.  
-- **China‑USA‑Handelskonflikt**: China hat Untersuchungen zu US‑Handelsbarrieren abgeschlossen, hält jedoch Ergebnisse zurück; gleichzeitig droht China mit Vergeltungsmaßnahmen, falls die USA ein Chip‑Export‑Gesetz verabschieden.  
-- **Geopolitische Risiken im Energiesektor**: Angriffe im Persischen Golf (Hormuz) führen zu Ölspills und erhöhen das Risiko für die globale Ölversorgung.  
-
-**BEOBACHTEN**  
-- **Entwicklung der Ölpreise** nach den Hormuz‑Angriffen und den damit verbundenen Umweltkatastrophen.  
-- **Weitere Sic
+- **US‑Politik & Geldpolitik**: Donald Trump bezeichnet die Federal Reserve als „gefährlichsten Feind“ und fordert niedrigere Zinsen; gleichzeitig drohen höhere Zölle auf kanadische Fahrzeuge ab 1. Januar.  
+- **Geopolitische Spannungen**: Die USA schli
 
 ---
-Artikel (24h): 45 | neu archiviert: 40 | Archiv gesamt: 11431
+Artikel (24h): 80 | neu archiviert: 82 | Archiv gesamt: 11513
 Quellen ohne Daten: Yahoo Finance, CoinDesk
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
