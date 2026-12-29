@@ -1,26 +1,30 @@
-# Markt-News 2026-12-28
+# Markt-News 2026-12-29
 
 **MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre Aufwärtsbewegung fort (S&P 500 +0,71 %, Nasdaq 100 +0,50 %), während die wichtigsten Krypto‑Assets weiter unter Druck standen (Bitcoin ‑1,39 %, Ethereum ‑2,31 %). Der Goldpreis fiel leicht, das Öl (WTI) legte dagegen zu.
+Die US‑Aktienmärkte setzten ihre leichte Abwärtsbewegung fort (S&P 500 ‑0,16 %, Nasdaq 100 ‑0,28 %), während der DAX ein kleines Plus von 0,10 % verzeichnete. Im Kryptobereich herrscht ausgeprägte Angst (Fear & Greed Krypto = 12), was sich in deutlichen Kursverlusten bei Bitcoin (‑1,57 %) und Ethereum (‑1,62 %) widerspiegelt.  
 
 **AKTIEN**  
-- **Dividenden‑ und Ausschüttungs‑News**: Mehrere WisdomTree‑Fonds (MidCap, LargeCap, High‑Dividend) geben Quartals‑Dividenden bekannt – ein positiver Signal‑Treiber für Income‑Investoren.  
-- **Einzel‑ und Sektor‑Bewegungen**: UAMY, USAR, UUUU, CRML, AGLT und weitere wurden als größte Tages‑Mover genannt; gleichzeitig droht Virax Biolabs wegen Konsolidierung einer Börsen‑Liste mit einem Delisting.  
-- **Energie‑ und Infrastruktur‑Deals**: Metlen verkauft 1 000 MW Speicherprojekte, Cadeler gewinnt einen Wind‑Fundament‑Auftrag (200‑300 Mio €) und Service Properties Trust refinanziert seine Kreditlinie mit 525 Mio $.  
-- **Technologie‑ und KI‑Entwicklungen**: Apollo prognostiziert ein mehr‑fache Wachstum der US‑AI‑Rechenkapazität bis 2028; Quantum X Labs erhält ein Patent für KI‑Quanten‑Fehlerkorrektur – beides könnte langfristig Tech‑Bewertungen stützen.
+- Dividenden‑Ankündigungen (21Shares Solana Staking ETF, 21Shares, Clockwise, SoFi Social 50 Income ETF, WisdomTree International MidCap) stärken das Interesse an renditeorientierten ETFs.  
+- Blackstone‑Real‑Estate‑Chef David Levine gibt Hinweise auf aktuelle Immobilien‑Buy‑Signals, was den Sektor wieder in den Fokus rückt.  
+- Energie‑ und Rohstoff‑News (Beyond Oil‑Expansion nach Guatemala, US‑10J‑Rendite +0,16 %) belasten Öl‑ und Energie‑Aktien leicht.  
+- Insider‑Käufe bei Under Armour und positive Aussichten für Chevron gegenüber Exxon Mobil (Investing.com‑Analyse) könnten defensive Konsum‑ und Energie‑Titel unterstützen.  
 
 **KRYPTO**  
-- **Extreme Angst‑Stimmung**: Fear & Greed‑Index für Krypto liegt bei 13 (Extreme Angst).  
-- **Regulatorische Aktivitäten**: Vietnam vergibt die erste Krypto‑Börsenlizenz (SCEX); Südkorea plant für 2027 quantum‑resistente Prüfungen für Krypto‑Listings.  
-- **Sicherheits‑ und Infrastruktur‑Probleme**: eCash meldet einen Breach, der Seed‑Phrasen preisgeben könnte; China warnt vor Malware, die Krypto‑Mining‑Hardware von AI‑Entwicklern angreift.  
-- **Markt‑Liquidität**: Bitcoin‑Mining‑Schwierigkeitsgrad fällt um 5,9 % – das erste Jahr mit rückläufiger Schwierigkeit seit 2026; Bitcoin‑ETFs verzeichnen am Weihnachtsabend ein Volumen‑Rückprall von 282 Mio $.
+- Extreme Angst‑Stimmung (Fear & Greed Krypto = 12) und starkes Outflow‑Verhalten (Bitcoin‑Kapitalabflüsse rekordverdächtig) treiben die Preise nach unten.  
+- Regulatorische Belastungen: Putin‑Gesetz zur Steuer‑Einbehaltung und Haftstrafe für illegales Mining erhöhen das Risiko für russische Exchanges.  
+- Positive Signale: Kazakhstan fügt geminedes Bitcoin zu seinen Reserven hinzu; Bitcoin‑ETFs verzeichnen 3‑tägige Zuflüsse von 449 Mio. USD.  
+- Markt‑Infrastruktur: Südkorea plant, Market‑Maker‑Regeln zu lockern, und Lido bereitet Governance‑Abstimmung für post‑quantum Staking an.  
 
 **MAKRO/POLITIK**  
-- **US‑Politik & Geldpolitik**: Donald Trump bezeichnet die Federal Reserve als „gefährlichsten Feind“ und fordert niedrigere Zinsen; gleichzeitig drohen höhere Zölle auf kanadische Fahrzeuge ab 1. Januar.  
-- **Geopolitische Spannungen**: Die USA schli
+- US‑Treasury‑Renditen steigen über 5 % (10‑Jahres‑Yield +0,16 %), während die Fed‑Protokolle erwartet werden.  
+- Geopolitische Spannungen: Trumps Drohungen gegenüber Kuba und die Kontrolle über den Hormus‑Stromweg erhöhen das Risiko für globale Risiko‑Assets.  
+- Europäische Geld‑/Zins‑Perspektiven: Diskussionen über Zinsentwicklung 2027 (Handelsblatt‑Artikel) und die deutsche Weihnachts‑Rally im DAX.  
+
+**BEOBACHTEN**  
+- Veröffentlichung der US‑Fed‑Minutes (Erwartunge
 
 ---
-Artikel (24h): 80 | neu archiviert: 82 | Archiv gesamt: 11513
+Artikel (24h): 124 | neu archiviert: 90 | Archiv gesamt: 11603
 Quellen ohne Daten: Yahoo Finance, CoinDesk
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
