@@ -1,31 +1,30 @@
-# Markt-News 2026-12-30
+# Markt-News 2026-12-31
 
 **MARKTLAGE**  
-Die US‑Aktienmärkte setzten ihre leichte Abwärtsbewegung fort (S&P 500 ‑0,34 %, Nasdaq 100 ‑0,60 %), während der DAX ein kleines Plus von 0,20 % verzeichnete. Kryptowährungen erholten sich deutlich (Bitcoin +1,28 %, Ethereum +2,68 %) und das Fear‑&‑Greed‑Index für Krypto liegt bei starkem Angst‑Signal (10).
+Die US‑Aktienmärkte haben gestern weiter nachgegeben (S&P 500 –0,84 %, Nasdaq 100 –0,72 %), während der DAX leicht zulegte (+0,35 %). Kryptowährungen erholten sich stark (Bitcoin +1,95 %, Ethereum +2,67 %) und das Risiko‑Sentiment bleibt bei „Extreme Angst“ (Fear & Greed Krypto 19).  
 
 **AKTIEN**  
-- Cyber‑Sicherheitsaktien erhalten Vorab‑Aufwärtsimpulse, da mehrere Artikel über steigende Nachfrage und neue Kaufempfehlungen berichten.  
-- Banken in Belgien und den Niederlanden verschärfen ihre Service‑Beschränkungen, was den Finanzsektor belastet.  
-- Der Rohstoff‑ und Energiesektor bleibt schwach: Öl (WTI) fällt um 2,70 % und Gold um 0,73 %.  
-- Analysten weisen auf mögliche „Death Crosses“ an den US‑Indizes hin, was technische Schwäche signalisieren könnte.
+- **Rohstoff‑ und Industrie‑Sektor**: Trump‑Tarife auf Kupfer und Spekulationen über Iran‑Sanktionen treiben Kupfer‑ und Ölpreise nach oben, was Industrie‑ und Energie‑Aktien begünstigt.  
+- **Technologie‑ und Cyber‑Sicherheit**: Analysten sehen 2027 ein starkes Wachstumspotenzial für Cyber‑Security‑Unternehmen nach jüngsten KI‑basierten Angriffen.  
+- **Pharma‑ und Gesundheitswesen**: Lilly bewirbt Zepbound mit einem $100‑Rabatt, während andere Pharma‑Aktien wegen günstigerer GLP‑1‑Konkurrenz unter Druck stehen.  
+- **Konsum‑ und Luxusgüter**: Kering verwirft teure Lagerbestände (157 000 Taschen/Schuhe) und signalisiert damit mögliche Margen‑Einbußen im Luxussegment.  
 
 **KRYPTO**  
-- Bitcoin‑Käufe auf Coinbase und Binance stehen im Fokus, während ein möglicher Durchbruch über 50 k $ diskutiert wird.  
-- Mehrere Crypto‑ETFs (z. B. Amplify‑Series) geben Dividendenausschüttungen bekannt, was das Interesse an Ertragsprodukten im Kryptobereich stärkt.  
-- Sicherheitsbedenken nehmen zu: Bittensor stoppt Blockproduktion, Solana‑Lender Save schließt wegen AI‑Sicherheitsrisiken, und mehrere Hacks (Coinbase, Binance) werden berichtet.  
-- Regulatorische Unsicherheit wächst, da 21Shares plant, neun US‑Crypto‑ETFs im Januar zu schließen, und US‑Gerichte gegen bestimmte Derivateprodukte vorgehen.
+- **Quantum‑Security‑Thema**: Bitcoin‑Rallye über $50 k wird von Hoffnungen auf quanten‑sichere Kryptografie befeuert; NSA warnt vor elliptischen Kurven.  
+- **Regulatorische Unsicherheit**: MiCA‑Deadlock in Polen, neue stabile‑Coin‑Regeln in New York und das „DEATH BET Act“ erhöhen das regulatorische Risiko.  
+- **Markt‑Liquidity**: Bitcoin‑ETFs ziehen $53 M Zuflüsse, während aktive Adressen um 11 % fallen – ein Hinweis auf Konzentration von Handelsvolumen.  
+- **Hacker‑Aktivität**: Mehrere Hacks (Bittensor, Coinbase, Google Gemini) und ein Rekord von $10 Mrd. Krypto‑Diebstahl 2026 schüren Angst.  
 
 **MAKRO/POLITIK**  
-- US‑10‑Jahres‑Rendite steigt um 0,56 % und signalisiert steigende Zins­erwartungen.  
-- Die EZB verzeichnet das größte Plus bei der Kreditvergabe an Unternehmen seit 2023, während der Euro gegenüber dem Dollar um 0,60 % schwächer ist.  
-- Geopolitische Spannungen nehmen zu: Trumps Kuba‑Streiks erhöhen das Risiko für die US‑Präsidentschaftswahl 2028 und könnten die Märkte weiter belasten.
+- **US‑Zins‑ und Inflationspolitik**: Fed‑Protokoll deutet auf weitere Zinserhöhungen hin; 10‑Jahres‑Yield steigt über 5,1 % nach Öl‑Rallye.  
+- **Geopolitik & Sanktionen**: Trump‑Tarife auf Kupfer und mögliche neue Sanktionen gegen den Iran treiben Rohstoffpreise an.  
+- **Regulierung von Prediction‑Markets**: Das „DEATH BET Act“ verbietet Wetten auf Krieg/Attentate, was das Markt‑Sentiment für risikoreiche Derivate beeinflussen könnte.  
 
 **BEOBACHTEN**  
-- Fed‑Protokoll und mögliche Zins‑Entscheidung im Januar, das die Erwartung einer dovish‑Wende prüfen könnte.  
-- Weiteres Vorgehen der US‑Gerichte gegen Crypto‑Derivate (z. B. Kalshi‑Fall) und die Schließung von Crypto‑ETFs durch 2
+-
 
 ---
-Artikel (24h): 146 | neu archiviert: 107 | Archiv gesamt: 11710
+Artikel (24h): 131 | neu archiviert: 100 | Archiv gesamt: 11810
 Quellen ohne Daten: Yahoo Finance, CoinDesk
 
 Automatisierte Modell-Ausgabe, keine Anlageberatung.
